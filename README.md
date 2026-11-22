@@ -1,24 +1,17 @@
 # VAKANÜVİS — Digital History Museum & Civilizations Collection
 
-[![Status](https://img.shields.io/badge/Status-Closed--Source%20Showcase-d4af37?style=flat-square)](#closed-source-notice)
-[![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Flask](https://img.shields.io/badge/Flask-3.x-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
-[![SQLite](https://img.shields.io/badge/SQLite-13--Table%20Relational-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-[![Leaflet](https://img.shields.io/badge/Leaflet.js-GeoJSON%20Atlas-199900?style=flat-square&logo=leaflet&logoColor=white)](https://leafletjs.com/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-Responsive%20UI-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Edge-TTS](https://img.shields.io/badge/Audio-Edge--TTS%20Museum%20Guide-5E5E5E?style=flat-square)](#core-features)
-[![Docker](https://img.shields.io/badge/Docker-Gunicorn-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
-[![Railway](https://img.shields.io/badge/Deploy-Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)](https://railway.app/)
+[![Live Site](https://img.shields.io/badge/Live%20Site-vakanuvis.tr-d4af37?style=flat-square&logo=googlechrome&logoColor=white)](https://vakanuvis.tr)
+[![Status](https://img.shields.io/badge/Status-Closed--Source%20Showcase-334155?style=flat-square)](#closed-source-notice)
 
 [🇬🇧 English](README.md) · [🇹🇷 Türkçe](README.tr.md)
 
-> **🇹🇷 Türkçe Özet:** **VAKANÜVİS**, 230 tarihî devlet ve imparatorluğu, 15.500+ şahsiyeti, 6.390+ muharebeyi ve 3.010+ mimari başyapıtı 13 tablolu ilişkisel SQLite veritabanı üzerinde sunan Türkçe bir dijital tarih müzesi ve medeniyetler ansiklopedisidir. Etkileşimli GeoJSON harita atlası, derin şahsiyet/devlet dosyaları, karşılaştırma modülü ve Edge-TTS tabanlı sesli rehber sunar. Tüm Türkçe dokümantasyon için [README.tr.md](README.tr.md) dosyasını inceleyebilirsiniz.
+> **🇹🇷 Türkçe Özet:** **VAKANÜVİS** ([vakanuvis.tr](https://vakanuvis.tr)), 230+ tarihî devlet ve imparatorluğu, 15.500+ şahsiyeti, 6.390+ muharebeyi ve 3.010+ mimari başyapıtı 13 tablolu ilişkisel SQLite veritabanı üzerinde sunan Türkçe bir dijital tarih müzesi ve medeniyetler ansiklopedisidir. Etkileşimli GeoJSON harita atlası, derin şahsiyet/devlet dosyaları, karşılaştırma modülü ve Edge-TTS tabanlı sesli rehber sunar. Tüm Türkçe dokümantasyon için [README.tr.md](README.tr.md) dosyasını inceleyebilirsiniz.
 
 ---
 
 ## Overview
 
-**VAKANÜVİS** is a full-stack Turkish-language digital history museum and interactive encyclopedia built to present world civilizations with archival depth and a refined museum-grade reading experience. Instead of shallow wiki summaries, every civilization, ruler, battle, treaty, and architectural monument is structured into a relational knowledge graph with academic citations, historical maps, and on-demand audio narration.
+**VAKANÜVİS** is a full-stack Turkish-language digital history museum and interactive encyclopedia live at **[vakanuvis.tr](https://vakanuvis.tr)**, built to present world civilizations with archival depth and a refined museum-grade reading experience. Instead of shallow wiki summaries, every civilization, ruler, battle, treaty, and architectural monument is structured into a relational knowledge graph with academic citations, historical maps, and on-demand audio narration.
 
 > This repository is a **public architecture & product showcase**. Source code, datasets, and curation scripts are kept in a private repository.
 
@@ -28,7 +21,7 @@
 
 | Domain | Curated Coverage |
 |---|---|
-| Historical States & Empires | **230** civilizations |
+| Historical States & Empires | **230+** civilizations |
 | Historical Figures & Rulers | **15,500+** biographies & dossiers |
 | Battles & Military Campaigns | **6,390+** documented engagements |
 | Architectural Masterpieces | **3,010+** monuments & works |
@@ -97,7 +90,8 @@ flowchart LR
 
 ## Screenshots & Demo Preview
 
-Visual walkthroughs, interactive atlas previews, and dossier screenshots can be presented live during technical interviews. *(Project screenshot assets can be placed in `assets/` when prepared for public display.)*
+- **Live Platform:** [https://vakanuvis.tr](https://vakanuvis.tr)
+- **Technical Walkthrough:** Visual walkthroughs, interactive atlas previews, and dossier screenshots can be presented live during technical interviews. *(Project screenshot assets can be placed in `assets/` when prepared for public display.)*
 
 ---
 

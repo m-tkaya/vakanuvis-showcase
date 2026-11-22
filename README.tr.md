@@ -1,14 +1,7 @@
 # VAKANÜVİS — Dijital Tarih Müzesi & Medeniyetler Koleksiyonu
 
-[![Durum](https://img.shields.io/badge/Durum-Kapalı%20Kaynak%20Vitrin-d4af37?style=flat-square)](#kapalı-kaynak-notu)
-[![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Flask](https://img.shields.io/badge/Flask-3.x-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
-[![SQLite](https://img.shields.io/badge/SQLite-13%20Tablolu%20İlişkisel-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-[![Leaflet](https://img.shields.io/badge/Leaflet.js-GeoJSON%20Atlas-199900?style=flat-square&logo=leaflet&logoColor=white)](https://leafletjs.com/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-Duyarlı%20Arayüz-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Edge-TTS](https://img.shields.io/badge/Ses-Edge--TTS%20Müze%20Rehberi-5E5E5E?style=flat-square)](#temel-özellikler)
-[![Docker](https://img.shields.io/badge/Docker-Gunicorn-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
-[![Railway](https://img.shields.io/badge/Dağıtım-Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)](https://railway.app/)
+[![Canlı Site](https://img.shields.io/badge/Canlı%20Site-vakanuvis.tr-d4af37?style=flat-square&logo=googlechrome&logoColor=white)](https://vakanuvis.tr)
+[![Durum](https://img.shields.io/badge/Durum-Kapalı%20Kaynak%20Vitrin-334155?style=flat-square)](#kapalı-kaynak-notu)
 
 [🇬🇧 English](README.md) · [🇹🇷 Türkçe](README.tr.md)
 
@@ -16,7 +9,7 @@
 
 ## Genel Bakış
 
-**VAKANÜVİS**, dünya medeniyetlerini yüzeysel ansiklopedi özetleri yerine akademik derinlik ve dijital müze estetiğiyle sunan tam yığın (full-stack) bir Türkçe tarih platformudur. Her devlet, hükümdar, muharebe, antlaşma ve mimari eser; akademik kaynakçaları, tarihî haritaları ve isteğe bağlı sesli anlatımıyla ilişkisel bir bilgi grafiği içinde kurgulanmıştır.
+**VAKANÜVİS**, **[vakanuvis.tr](https://vakanuvis.tr)** adresinde yayında olan; dünya medeniyetlerini yüzeysel ansiklopedi özetleri yerine akademik derinlik ve dijital müze estetiğiyle sunan tam yığın (full-stack) bir Türkçe tarih platformudur. Her devlet, hükümdar, muharebe, antlaşma ve mimari eser; akademik kaynakçaları, tarihî haritaları ve isteğe bağlı sesli anlatımıyla ilişkisel bir bilgi grafiği içinde kurgulanmıştır.
 
 > Bu depo **herkese açık mimari ve ürün vitrinidir**. Kaynak kodlar, veri setleri ve içerik üretim araçları gizlilik amacıyla private repoda tutulmaktadır.
 
@@ -26,7 +19,7 @@
 
 | Koleksiyon Alanı | Kürasyonu Yapılmış Veri |
 |---|---|
-| Tarihî Devletler & İmparatorluklar | **230** medeniyet |
+| Tarihî Devletler & İmparatorluklar | **230+** medeniyet |
 | Tarihî Şahsiyetler & Hükümdarlar | **15.500+** biyografi ve dosya |
 | Savaşlar & Muharebeler | **6.390+** kayıtlı çatışma |
 | Mimari Başyapıtlar | **3.010+** eser ve anıt |
@@ -95,7 +88,8 @@ flowchart LR
 
 ## Ekran Görüntüleri & Demo
 
-Uygulama içi harita görünümü, dosya sekmeleri ve sesli rehber deneyimi teknik görüşmeler sırasında canlı olarak sunulabilir. *(Herkese açık görseller hazırlandığında `assets/` klasörüne eklenebilir.)*
+- **Canlı Platform:** [https://vakanuvis.tr](https://vakanuvis.tr)
+- **Teknik İnceleme:** Uygulama içi harita görünümü, dosya sekmeleri ve sesli rehber deneyimi teknik görüşmeler sırasında canlı olarak sunulabilir. *(Herkese açık görseller hazırlandığında `assets/` klasörüne eklenebilir.)*
 
 ---
 
